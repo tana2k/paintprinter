@@ -2,7 +2,7 @@ import numpy
 import cv2
 
 # Calculate a "distance" between colors. Using euclidean distance here
-def colorDist(c1, c2): # c2 is bgr
+def colorDist(c1, c2):
     x1, y1, z1 = int(c1[0]), int(c1[1]),  int(c1[2])
     x2, y2, z2 = int(c2[0]), int(c2[1]),  int(c2[2])
     # Given the purposes of finding the smallest distance, we'll just return the distance squared
